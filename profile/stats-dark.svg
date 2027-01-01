@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">James Gebbie-Rayet&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 378, Total Commits  : 9897, Total PRs: 1819, Total Issues: 261, Contributed to (last year): 53</desc>
+        <desc id="descId">Total Stars Earned: 379, Total Commits  : 9897, Total PRs: 1819, Total Issues: 261, Contributed to (last year): 53</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 18.951968728837546;
+        stroke-dashoffset: 18.929155458436977;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >378</text>
+      >379</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
